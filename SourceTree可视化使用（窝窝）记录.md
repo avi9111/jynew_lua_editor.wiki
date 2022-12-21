@@ -17,6 +17,13 @@
 putty的使用方法，还是记录一下吧
 
 # 一些配置不一定需要同步，反而影响多人开发，如何排除
+多余的如下：1）每个开发者使用的Unity不能说差很多，也都会多多少少有些版本差异，各使用不同的Unity版本进行开发，其实没问题的。。
+
+![image](https://user-images.githubusercontent.com/10510839/208845663-ee9ef34c-6010-4d2d-bea4-56bb6b5d3a28.png)
+
+2）例如最后打开的是哪个场景了，Editor 的Layout位置，真的每个人的习惯都不同
+
+![image](https://user-images.githubusercontent.com/10510839/208845705-8a9998b3-b196-4f9b-bd6f-9ce24eb161af.png)
 
 
 # 参考
