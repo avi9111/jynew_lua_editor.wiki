@@ -4,8 +4,17 @@
 
 ![image](https://user-images.githubusercontent.com/10510839/208843490-52085851-b71e-41c0-a49c-c631d0f4e794.png)
 
-![image](https://user-images.githubusercontent.com/10510839/208844268-dd20faef-2ff9-4d9a-b1f5-aca13447435f.png)
+一开始以为是SourceTree的问题，后来发现原来是项目添加了.ignores
 
+![image](https://user-images.githubusercontent.com/10510839/208844421-55de38cd-ce2f-48b8-9736-a7af946ff617.png)
+
+
+# 从排除中提交
+
+# 直接Https提交
+个人是建议用回SourceTree自带的putty处理的，但后来发现自身项目设置的原因，直接https提交也是可以的（不确定是否因为启动了putty)
+
+putty的使用方法，还是记录一下吧
 
 # 一些配置不一定需要同步，反而影响多人开发，如何排除
 
